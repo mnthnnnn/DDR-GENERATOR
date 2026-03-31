@@ -1,0 +1,104 @@
+{
+  "executive_summary": "The inspection of Flat No. 103 and parts of Flat No. 203 reveals widespread water ingress and associated damage. A primary concern is the recurring dampness observed at skirting levels across the Hall, Common Bedroom, Master Bedroom, and Kitchen in Flat No. 103, often manifesting with efflorescence in some areas. Thermal imaging consistently indicates temperature differentials, reinforcing the presence of moisture within these structures.\n\nMajor areas of leakage originate from defective tile joints, tile hollowness, and plumbing issues primarily within the Common and Master Bathrooms of Flat No. 103, extending to Flat No. 203. External architectural flaws, specifically cracks in the building's external wall, are contributing to dampness in the Master Bedroom. Furthermore, significant seepage has been noted at the Parking ceiling below Flat No. 103, alongside dampness in the Common Bathroom ceiling, indicating water penetration from floors above.\n\nThe inspection highlights critical failures in waterproofing and plumbing integrity, requiring immediate attention to prevent further structural degradation and maintain inhabitant comfort. These issues are indicative of a need for comprehensive intervention to seal water entry points and remediate existing moisture damage.",
+  "suggested_therapies": [
+    {
+      "title": "BATHROOM WATERPROOFING AND GROUTING",
+      "description": "Thoroughly clean and re-grout all loose and gapped tile joints in the Common and Master Bathrooms. Address any tile hollowness by re-fixing or replacing affected tiles. Apply a robust waterproofing membrane beneath the tiles to prevent future water seepage into adjacent rooms and ceilings. This stops water from entering through the floor into the structure below."
+    },
+    {
+      "title": "PLUMBING REPAIR",
+      "description": "Inspect and repair all identified plumbing leaks, including loose joints and outlet leakages in the bathrooms (e.g., Common Bathroom, Flat No. 203 bathroom). Ensure all fixtures (flush tanks, showers, angle cocks, bibcocks, washbasins) are properly sealed and functional. Defective plumbing is a direct source of water leakage into walls and ceilings."
+    },
+    {
+      "title": "EXTERNAL WALL CRACK REPAIR AND WATERPROOFING",
+      "description": "Repair all observed cracks on the external wall, especially near the Master Bedroom. This involves cutting 'V' grooves, filling with a non-shrink polymer modified mortar, and applying an elastomeric waterproof coating. Properly seal any openings around pipes and ensure ducts are watertight to prevent rain or external moisture from penetrating the building envelope and causing interior dampness."
+    },
+    {
+      "title": "INTERNAL WALL DAMPNESS TREATMENT AND PLASTER REWORK",
+      "description": "For areas affected by skirting level dampness and efflorescence (Hall, Bedrooms, Kitchen, Master Bedroom), remove the compromised plaster up to the affected height. Apply a salt-resistant waterproofing chemical to the masonry, followed by re-plastering with waterproof cement plaster. Ensure proper curing and then repaint with anti-dampness paint. This process addresses the visible damage and fortifies the interior walls against residual moisture."
+    },
+    {
+      "title": "CEILING LEAKAGE REPAIR",
+      "description": "For ceiling dampness in the Common Bathroom and Parking Area, identify and rectify the source of leakage from the floor above. This typically involves inspecting and waterproofing the bathroom floor of the unit directly above (Flat No. 103's bathroom for the parking ceiling, and potentially Flat No. 203's bathroom for Flat No. 103's common bathroom ceiling). Once the source is sealed, the damaged ceiling plaster should be removed, the surface treated with a damp-proofing agent, re-plastered, and repainted."
+    }
+  ],
+  "final_report": [
+    {
+      "impacted_area": "Hall of Flat No. 103",
+      "negative_side_inputs": "Observed gaps between the tile joints of Common Bathroom of Flat No. 103",
+      "positive_side_inputs": "Observed dampness at the skirting level of Hall of Flat No. 103",
+      "client_friendly_summary": "The Hall of Flat No. 103 is experiencing dampness. This is likely caused by defective tile joints or hollowness in the adjacent Common Bathroom. Water is seeping through these imperfections, causing visible damage to the interior walls.",
+      "inspection_photo_reference": "inspection_p10_img0.png",
+      "thermal_image_id": "RB02380X.JPG",
+      "thermal_hotspot": "28.8 \u00b0C",
+      "thermal_coldspot": "23.4 \u00b0C",
+      "image_caption": "IMAGE: DAMPNESS OBSERVED AT HALL OF FLAT NO. 103"
+    },
+    {
+      "impacted_area": "the Common Bedroom of Flat No. 103",
+      "negative_side_inputs": "Observed gaps between the tile joints of Common Bathroom of Flat No. 103",
+      "positive_side_inputs": "Observed dampness at the skirting level of the Common Bedroom of Flat No. 103",
+      "client_friendly_summary": "The Common Bedroom of Flat No. 103 is experiencing dampness. This is likely caused by defective tile joints or hollowness in the adjacent Common Bathroom. Water is seeping through these imperfections, causing visible damage to the interior walls.",
+      "inspection_photo_reference": "inspection_p11_img4.jpeg",
+      "thermal_image_id": "RB02403X.JPG",
+      "thermal_hotspot": "25.5 \u00b0C",
+      "thermal_coldspot": "20.5 \u00b0C",
+      "image_caption": "IMAGE: DAMPNESS OBSERVED AT THE COMMON BEDROOM OF FLAT NO. 103"
+    },
+    {
+      "impacted_area": "Master Bedroom of Flat No. 103",
+      "negative_side_inputs": "Observed gaps between the tile joints of Master Bedroom Bathroom of Flat No. 103",
+      "positive_side_inputs": "Observed dampness at the skirting level of Master Bedroom of Flat No. 103",
+      "client_friendly_summary": "The Master Bedroom of Flat No. 103 is experiencing dampness. This is likely caused by defective tile joints or hollowness in the adjacent Master Bedroom Bathroom. Water is seeping through these imperfections, causing visible damage to the interior walls.",
+      "inspection_photo_reference": "inspection_p12_img5.jpeg",
+      "thermal_image_id": "RB02392X.JPG",
+      "thermal_hotspot": "25.8 \u00b0C",
+      "thermal_coldspot": "20.8 \u00b0C",
+      "image_caption": "IMAGE: DAMPNESS OBSERVED AT MASTER BEDROOM OF FLAT NO. 103"
+    },
+    {
+      "impacted_area": "Kitchen of Flat No. 103",
+      "negative_side_inputs": "Observed gaps between the tile joints of Master Bedroom Bathroom of Flat No. 103",
+      "positive_side_inputs": "Observed dampness at the skirting level of Kitchen of Flat No. 103",
+      "client_friendly_summary": "The Kitchen of Flat No. 103 is experiencing dampness. This is likely caused by defective tile joints or hollowness in the adjacent Master Bedroom Bathroom. Water is seeping through these imperfections, causing visible damage to the interior walls.",
+      "inspection_photo_reference": "inspection_p15_img0.png",
+      "thermal_image_id": "RB02397X.JPG",
+      "thermal_hotspot": "26.3 \u00b0C",
+      "thermal_coldspot": "21.3 \u00b0C",
+      "image_caption": "IMAGE: DAMPNESS OBSERVED AT KITCHEN OF FLAT NO. 103"
+    },
+    {
+      "impacted_area": "Master Bedroom of Flat No. 103",
+      "negative_side_inputs": "Observed cracks on the External wall of building near Master Bedroom of Flat No. 103",
+      "positive_side_inputs": "Observed dampness & efflorescence on the wall surface of Master Bedroom of Flat No. 103",
+      "client_friendly_summary": "The Master Bedroom of Flat No. 103 is experiencing dampness and efflorescence. This is likely caused by external wall cracks in the adjacent External wall of building. Water is seeping through these imperfections, causing visible damage to the interior walls.",
+      "inspection_photo_reference": "inspection_p16_img6.jpeg",
+      "thermal_image_id": "RB02401X.JPG",
+      "thermal_hotspot": "25.6 \u00b0C",
+      "thermal_coldspot": "20.6 \u00b0C",
+      "image_caption": "IMAGE: DAMPNESS AND EFFLORESCENCE OBSERVED AT MASTER BEDROOM OF FLAT NO. 103"
+    },
+    {
+      "impacted_area": "Parking ceiling below Flat No. 103",
+      "negative_side_inputs": "Observed plumbing issue & gaps between the tile joints of Common Bathroom of Flat No. 103",
+      "positive_side_inputs": "Observed leakage at the Parking ceiling below Flat No. 103",
+      "client_friendly_summary": "The Parking ceiling below Flat No. 103 is experiencing leakage. This is likely caused by plumbing defects in the adjacent Common Bathroom. Water is seeping through these imperfections, causing visible damage to the interior walls.",
+      "inspection_photo_reference": "inspection_p19_img6.jpeg",
+      "thermal_image_id": "RB02384X.JPG",
+      "thermal_hotspot": "27.3 \u00b0C",
+      "thermal_coldspot": "22.3 \u00b0C",
+      "image_caption": "IMAGE: LEAKAGE OBSERVED AT PARKING CEILING BELOW FLAT NO. 103"
+    },
+    {
+      "impacted_area": "Common Bathroom of Flat No. 103",
+      "negative_side_inputs": "Observed gap between tile joints of Common & Master Bedroom Bathrooms of Flat No. 203.",
+      "positive_side_inputs": "Observed mild dampness at the ceiling of Common Bathroom of Flat No. 103",
+      "client_friendly_summary": "The ceiling of the Common Bathroom in Flat No. 103 is experiencing mild dampness. This issue is linked to open tile joints and potential outlet leakage in the Common and Master Bedroom Bathrooms of Flat No. 203. Water from the upper floor is seeping downwards, causing visible dampness in the ceiling below.",
+      "inspection_photo_reference": "inspection_p21_img6.jpeg",
+      "thermal_image_id": "RB02390X.JPG",
+      "thermal_hotspot": "26.9 \u00b0C",
+      "thermal_coldspot": "21.9 \u00b0C",
+      "image_caption": "IMAGE: MILD DAMPNESS OBSERVED AT COMMON BATHROOM CEILING, POTENTIAL SOURCE FROM FLAT NO. 203"
+    }
+  ]
+}
